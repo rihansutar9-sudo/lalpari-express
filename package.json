@@ -1,0 +1,11 @@
+{
+  "name": "lalpari-express",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lalpari Express bus reservation demo with a Node.js backend and persistent JSON storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" }
+}
